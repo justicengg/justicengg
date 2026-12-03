@@ -10,4 +10,5 @@
 
 ## Connect
 
-[![X: @kai_jsk](https://img.shields.io/badge/%40kai__jsk-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kai_jsk)
+[![X: @kai_jsk](https://img.shields.io/badge/%40kai__jsk-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kai_jsk)
+[![Follow on GitHub](https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/justicengg)
