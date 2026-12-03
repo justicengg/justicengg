@@ -34,6 +34,6 @@ I start by defining companies, people, events, their relationships, and what cou
 
 ## 技术栈 · Tech Stack
 
-**PYTA** · ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-20232A?style=flat-square&logo=astro&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+**PYTA** · ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **个人项目与技能 · Personal Projects & Skills** · ![Rust](https://img.shields.io/badge/Rust-20232A?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-705D00?style=flat-square&logo=javascript&logoColor=white) ![Java](https://img.shields.io/badge/Java-B94C00?style=flat-square&logo=openjdk&logoColor=white)
